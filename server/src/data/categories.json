@@ -1,0 +1,86 @@
+[
+  {
+    "id": "CAT-001",
+    "name": "Electronics",
+    "slug": "electronics",
+    "description": "Headphones, speakers, chargers and small gadgets",
+    "createdAt": "2021-12-01T09:00:00Z"
+  },
+  {
+    "id": "CAT-002",
+    "name": "Home & Kitchen",
+    "slug": "home-and-kitchen",
+    "description": "Cookware, storage and home essentials",
+    "createdAt": "2021-12-01T09:00:00Z"
+  },
+  {
+    "id": "CAT-003",
+    "name": "Apparel",
+    "slug": "apparel",
+    "description": "Everyday clothing for men and women",
+    "createdAt": "2021-12-01T09:00:00Z"
+  },
+  {
+    "id": "CAT-004",
+    "name": "Sports & Outdoors",
+    "slug": "sports-and-outdoors",
+    "description": "Fitness gear and outdoor equipment",
+    "createdAt": "2021-12-01T09:00:00Z"
+  },
+  {
+    "id": "CAT-005",
+    "name": "Beauty & Personal Care",
+    "slug": "beauty-and-personal-care",
+    "description": "Skincare, haircare and grooming",
+    "createdAt": "2021-12-01T09:00:00Z"
+  },
+  {
+    "id": "CAT-006",
+    "name": "Books & Stationery",
+    "slug": "books-and-stationery",
+    "description": "Notebooks, planners and bestselling books",
+    "createdAt": "2021-12-01T09:00:00Z"
+  },
+  {
+    "id": "CAT-007",
+    "name": "Toys & Games",
+    "slug": "toys-and-games",
+    "description": "Board games, puzzles and kids toys",
+    "createdAt": "2021-12-01T09:00:00Z"
+  },
+  {
+    "id": "CAT-008",
+    "name": "Pet Supplies",
+    "slug": "pet-supplies",
+    "description": "Food, toys and accessories for pets",
+    "createdAt": "2021-12-01T09:00:00Z"
+  },
+  {
+    "id": "CAT-009",
+    "name": "Furniture",
+    "slug": "furniture",
+    "description": "Desks, chairs and storage furniture",
+    "createdAt": "2021-12-01T09:00:00Z"
+  },
+  {
+    "id": "CAT-010",
+    "name": "Grocery & Gourmet",
+    "slug": "grocery-and-gourmet",
+    "description": "Coffee, tea, snacks and pantry staples",
+    "createdAt": "2021-12-01T09:00:00Z"
+  },
+  {
+    "id": "CAT-011",
+    "name": "Health & Wellness",
+    "slug": "health-and-wellness",
+    "description": "Supplements, monitors and recovery gear",
+    "createdAt": "2021-12-01T09:00:00Z"
+  },
+  {
+    "id": "CAT-012",
+    "name": "Office Supplies",
+    "slug": "office-supplies",
+    "description": "Desk accessories, printers and paper",
+    "createdAt": "2021-12-01T09:00:00Z"
+  }
+]

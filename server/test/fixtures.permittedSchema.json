@@ -1,0 +1,110 @@
+{
+  "schema": "bi",
+  "relations": {
+    "categories": [
+      "id",
+      "name",
+      "slug",
+      "description",
+      "created_at"
+    ],
+    "customers": [
+      "id",
+      "first_name",
+      "last_name",
+      "email",
+      "phone",
+      "city",
+      "state",
+      "country",
+      "region",
+      "segment",
+      "acquisition_channel",
+      "signup_date"
+    ],
+    "order_items": [
+      "id",
+      "order_id",
+      "product_id",
+      "quantity",
+      "unit_price",
+      "line_total"
+    ],
+    "orders": [
+      "id",
+      "customer_id",
+      "order_date",
+      "status",
+      "channel",
+      "currency",
+      "discount_code",
+      "subtotal",
+      "discount",
+      "shipping_fee",
+      "tax",
+      "total",
+      "shipping_city",
+      "shipping_state",
+      "shipping_country"
+    ],
+    "payments": [
+      "id",
+      "order_id",
+      "amount",
+      "currency",
+      "method",
+      "status",
+      "transaction_ref",
+      "paid_at",
+      "refunded_at"
+    ],
+    "products": [
+      "id",
+      "sku",
+      "name",
+      "category_id",
+      "price",
+      "cost",
+      "stock_quantity",
+      "is_active",
+      "created_at"
+    ],
+    "order_facts": [
+      "order_id",
+      "customer_id",
+      "order_date",
+      "order_month",
+      "order_year",
+      "order_status",
+      "channel",
+      "subtotal",
+      "discount",
+      "shipping_fee",
+      "tax",
+      "total",
+      "payment_status",
+      "payment_method",
+      "is_revenue",
+      "customer_segment",
+      "customer_region"
+    ],
+    "sales_line_facts": [
+      "order_item_id",
+      "order_id",
+      "order_date",
+      "order_month",
+      "order_year",
+      "customer_id",
+      "is_revenue",
+      "product_id",
+      "product_name",
+      "category_id",
+      "category_name",
+      "quantity",
+      "unit_price",
+      "line_total",
+      "line_cost",
+      "line_gross_profit"
+    ]
+  }
+}
